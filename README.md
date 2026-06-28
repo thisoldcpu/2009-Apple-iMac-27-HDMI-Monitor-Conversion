@@ -182,8 +182,8 @@ Power button hold / soft off
 | Bucks (×2) | + |
 | XIAO ESP32-S3 (×2) | + |
 | LILYGO TTGO-VGA | + |
-| USB Hubs (×2) | + |
-| LM386 amp circuit | + |
+| USB 2.0 hub boards (×2) | + |
+| TPA6211A1 (x2)  | + |
 | PETG / PLA-CF filament | + |
 | Misc (JST, wire, shrink) | + |
 | **Net** | **< $0 before parts / ~$150–180 complete** |
