@@ -90,7 +90,7 @@ NOTE: This is not Target Display Mode. The Apple logic board is removed; the ori
 
 ### Audio
 - Source: HDMI controller board audio output
-- Amplification: 2× LM386 (pending delivery) driving original Apple speakers
+- Amplification: 2× TPA6211A1 3.1-W mono fully differential amplifiers (pending delivery) driving original Apple speakers
 - Both 1/8" jacks on rear I/O driven from same amp circuit
 
 ### Rear I/O (Custom PETG Insert)
